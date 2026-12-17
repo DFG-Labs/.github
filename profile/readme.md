@@ -1,8 +1,6 @@
 # DFG Labs
 
-<img src="https://raw.githubusercontent.com/DFG-Labs/.github/main/Color%20logo%20with%20background.png" alt="Digital Fortifications Group logo" width="320" />
-
-**Research. Engineering. Innovation.**
+![DFG Labs — Research. Engineering. Innovation. A division of Digital Fortifications Group](https://raw.githubusercontent.com/DFG-Labs/.github/main/DFG_Labs_GitHub_Banner_1600x500.png)
 
 DFG Labs is the research and software development division of [Digital Fortifications Group](https://dfghq.com).
 
